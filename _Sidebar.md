@@ -1,4 +1,4 @@
-[Overview](https://github.com/tcdixon4/error_clamp/wiki)
+[Overview](https://github.com/tcdixon4/error_clamp/wiki/Overview)
 
 Model framework
 * [Signal Detection](https://github.com/tcdixon4/error_clamp/wiki/Signal-Detection)
