@@ -2,7 +2,7 @@
 
 ***
 
-This wiki introduces a novel 2-process model of sensorimotor adaptation. While first motivated by results from visual error clamp adaptation studies [citation], it describes a framework that can be applied to sensorimotor adaptation as a more general phenomenon. The structure may indeed have relevance in more generic tool-learning, such as the increasingly popular field of brain-machine interfaces. 
+This wiki introduces a novel 2-process model of sensorimotor adaptation. While first motivated by results from visual error clamp adaptation studies [citation], it describes a framework that can be applied to sensorimotor adaptation as a more general phenomenon. The structure may indeed have relevance in generic tool-learning, such as the increasingly popular field of brain-machine interfaces. 
 
 
 
