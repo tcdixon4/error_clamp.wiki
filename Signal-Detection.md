@@ -1,0 +1,5 @@
+The first stage of the model is posed as a signal detection problem. The high-level ideas and the mathematical implementation are outlined below in the context of visuomotor adaptation.
+
+When presented with a visual reach target, individuals issue a motor command intended to control their arm from the starting position to the target. For a given motor command there will be some associated output that can be perceived visually. We will refer to this transformation as the "transfer function", and the object that it describes as the "plant". The decision of which motor command to deliver based on the visual information provided reflects an internal model of this plant, which has been groomed by past experience. Each motor command is therefore accompanied by an _expected_ sensory outcome, reflecting a simulation of the motor command through the internal model of the plant, and an _actual_ sensory outcome. Adaptation describes the process by which the internal model of the plant is updated to more accurately represent the true transfer function between motor and visual space.
+
+IN PROGRESS
