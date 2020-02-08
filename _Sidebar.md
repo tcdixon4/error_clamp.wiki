@@ -10,6 +10,6 @@ Experimental testing
 
 Discussion
 * [Neurophysiological and anatomical substrates](https://github.com/tcdixon4/error_clamp/wiki/Neurophysiological-and-anatomical-substrates)
-* [Weaknesses of the model and other considerations](https://github.com/tcdixon4/error_clamp/wiki/Weaknesses)
+* [Weaknesses of the model and other considerations](https://github.com/tcdixon4/error_clamp/wiki/Weaknesses-of-the-model-and-other-considerations)
 
 [Citations](https://github.com/tcdixon4/error_clamp/wiki/Citations)
