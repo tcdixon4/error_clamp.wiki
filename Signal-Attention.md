@@ -1,1 +1,1 @@
-blah blah
+The second stage of the model concerns the choice of action following error detection. Using the history of intended behavioral changes and observed output, its key feature is that it learns a sense of agency or control over the plant. Updates in the internal model are only made when there is a strong "belief" that intended changes will actually have an effect. 
