@@ -19,7 +19,9 @@ Here, `x` represents the state of the internal model of the plant. `A` is a forg
 Binary errors are another form of corrective signal that can drive adaptation. One example of this is learning from reward prediction errors (RPE), which simply indicate success or failure. This has been shown to drive adaptation in the absence of visual feedback in a visuomotor rotation task (Izawa and Shadmehr, 2011). Here we propose a form of SPE adaptation that is driven by binary discrimination of errors. Importantly, error detection is stochastic as well, with probability of detection being a function of the error size:
 
 &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <img src="https://render.githubusercontent.com/render/math?math=k\in \{ 0,1\} ">  
-&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <img src="https://render.githubusercontent.com/render/math?math=p(k=1|d) = f(d)"> <br />
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <img src="https://render.githubusercontent.com/render/math?math=p(k=1 \mid d) = f(d)"> <br />
+
+In practice, this conditional probability function need only be bounded on the range [0,1], with &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <img src="https://render.githubusercontent.com/render/math?math=f(0)=0">.
 
 
 
