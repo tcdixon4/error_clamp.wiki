@@ -1,4 +1,4 @@
-The first stage of the model is posed as a signal detection problem. The high-level ideas and the mathematical implementation are outlined below in the context of visuomotor adaptation.
+The first stage of the model is posed as a signal detection problem and is concerned with the type of error corrective signal used in adaptation. The high-level ideas and mathematical implementation are outlined below in the context of visuomotor adaptation.
 
 ## Fundamentals of adaptation using sensory prediction errors (SPE)
 
@@ -8,7 +8,7 @@ When presented with a visual reach target, individuals issue a motor command int
 
 ### Continuous graded error signals and gradient descent
 
-This first stage of the model is concerned with the type of error corrective signal used in adaptation. During adaptation, there must be some form of comparison between the _expected_ and _actual_ sensory outcomes that results in an error signal. The error signal can theoretically take multiple forms. The most common model of SPE adaptation utilizes a form of gradient descent with continuous graded error signals. This takes the form of a standard linear dynamical system:
+During adaptation, there must be some form of comparison between the _expected_ and _actual_ sensory outcomes that results in an error corrective signal. The error signal can theoretically take multiple forms. The most common model of SPE adaptation uses continuous graded error signals with gradient descent. This is formalized as a standard linear dynamical system:
 
 &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <img src="https://render.githubusercontent.com/render/math?math=x_{n%2B1} = Ax_n %2B Bu_n"> <br />   
 
@@ -16,9 +16,13 @@ Here, `x` represents the state of the internal model of the plant. `A` is a forg
 
 ### Binary error signals and stochastic detection
 
-Binary errors are another form of corrective signal that can drive adaptation. One example of this is learning from reward prediction errors (RPE) which simply indicate success or failure. This has been shown to drive adaptation in the absence of visual feedback in a visuomotor rotation task (Izawa and Shadmehr, 2011). We propose a form of SPE adaptation 
+Binary errors are another form of corrective signal that can drive adaptation. One example of this is learning from reward prediction errors (RPE), which simply indicate success or failure. This has been shown to drive adaptation in the absence of visual feedback in a visuomotor rotation task (Izawa and Shadmehr, 2011). Here we propose a form of SPE adaptation that is driven by binary discrimination of errors. Importantly, error detection is stochastic as well, with probability of detection being a function of the error size:
+
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <img src="https://render.githubusercontent.com/render/math?math=k\in \{ 0,1\} ">  
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <img src="https://render.githubusercontent.com/render/math?math=p(k=1|d) = f(d)"> <br />
 
 
-IN PROGRESS
+
+
 
 
