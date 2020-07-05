@@ -23,6 +23,8 @@ Binary errors are another form of corrective signal that can drive adaptation. O
 
 Where `k` is a Bernoulli random variable that describes whether an error was detected, and `d` is the error magnitude on which the probability depends. In practice, the conditional probability function need only be bounded on the range <img src="https://render.githubusercontent.com/render/math?math=[0,1]">, with <img src="https://render.githubusercontent.com/render/math?math=f(0)=0">. While the function should be non-decreasing over a reasonable range, one may choose to implement a decreasing regime to ignore large errors, which is an empirical result of adaptation studies. In our code example, we have used the cumulative density function of the normal distribution as our conditional probability function, parameterized by `μ` and `σ` and evaluated at `d`. 
 
+[[images/error_detection_probability.png]]
+
 The stochasticity of error detection is a key feature that guarantees convergence. If we think of each experience/iteration of behavior as a step in a Markov process, then our probability of detecting an error (and subsequently changing behavior) reduces as one approaches optimal behavior. Considerations about "directionality" of error signals are discussed in the section [Weaknesses of the model and other considerations](https://github.com/tcdixon4/error_clamp/wiki/Weaknesses-of-the-model-and-other-considerations).
 
 
