@@ -14,5 +14,5 @@ In our code examples, we have implemented this belief as a running history of th
 
 Below is a single session error clamp simulation using a 6 degree clamp without motor noise. The top plot shows the behavior on every trial. Open blue circles indicate the "detection" of an error, and filled red circles indicate errors that have also been "attended" and used for updating the internal model. The bottom plot shows the belief on each trial, which corresponds to the probability that a detected error will also be attended.
 
-[[]]
+[[images/6degree_single_simulation.png]]
 
