@@ -1,4 +1,4 @@
-The first stage of the model is posed as a signal detection problem and is concerned with the type of error corrective signal used in adaptation. The high-level ideas and mathematical implementation are outlined below in the context of visuomotor adaptation.
+The first stage of the model is posed as a signal detection problem and is concerned with the type of error corrective signal used in adaptation. The high-level ideas and a basic mathematical implementation are outlined below in the context of visuomotor adaptation.
 
 ## Fundamentals of adaptation using sensory prediction errors (SPE)
 
