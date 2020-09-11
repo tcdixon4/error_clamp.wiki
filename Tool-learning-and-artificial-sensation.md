@@ -4,3 +4,4 @@ The initiation of a motor command begins a cascade of patterned activity in the 
 
 ### Multi-sensory integration and the brain as a statistical computing machine
 
+The brain may be thought of as a giant statistical computing machine, built to discover and exploit correlations in the world for survival. Correlation-based learning in the brain has been extensively modeled and physiologically analyzed down to the cellular level. 
