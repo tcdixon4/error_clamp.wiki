@@ -1,4 +1,4 @@
-## Efference copies as a pseudo-sensory signal
+### Efference copies as a pseudo-sensory signal
 
 The initiation of a motor command begins a cascade of patterned activity in the nervous system. Some readout of this activity makes its way to the muscles to create movement, but copies of the signal are thought to be represented elsewhere as what we call "efference copies." The process of adaptation asks two questions and compares the answers: (1) What did I do internally? (2) What did I observe externally? The first question regards efference copies, which we can think of as pseudo-sensory signals that are compared to more traditional sensory signals (e.g. vision, proprioception) during adaptation. In reality, the division between internally and externally generated signals may not mean much to the brain. If we view efference copies in this light, then we can consider adaptation as a form of multi-sensory integration and draw on the formalism of that field.
 
